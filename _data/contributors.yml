@@ -463,7 +463,7 @@
   active: 1
   projects:
     - title: "Enhance Clang Diagnostics"
-      status: Ongoing
+      status: Completed
       description: |
         This project focuses on enhancing Clang's diagnostics by addressing gaps in compiler warnings and errors.
         Key tasks include implementing diagnostics for recent C2y standard papers, detecting silent semantic changes
@@ -471,6 +471,10 @@
         Additionally, the project will improve diagnostic wording, add missing fix-it hints, and implement warnings
         for undefined behavior like self-initialization, improving the overall developer experience and code safety.
       proposal: /assets/docs/Enhance_Clang_Diagnostics_Proposal_Aditya_2026.pdf
+      report: |
+        [Final blog post](/blogs/cppalliance26_aditya_medhane_enhance_clang_diagnostics_final/){:target="_blank"},
+        [Midterm presentation](/assets/presentations/Aditya_Medhane_Enhance_Clang_Diagnostics_Midterm.pdf){:target="_blank"},
+        [CRCon26 slides](/assets/presentations/Aditya_Medhane-CRCon26_Enhancing_Clang_Diagnostics.pdf){:target="_blank"}
       mentors: Vassil Vassilev, Aaron Jomy
 
 - name: Peiqi Li

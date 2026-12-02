@@ -265,6 +265,7 @@
       speaker:
         name: "Aditya Medhane"
       time_cest: "17:50 - 18:10"
+      slides: /assets/presentations/Aditya_Medhane-CRCon26_Enhancing_Clang_Diagnostics.pdf
       description: |
         This talk covers my fellowship work on Clang diagnostics. It follows
         the path of enabling -Wunused-template under -Wall, from a 20-PR
