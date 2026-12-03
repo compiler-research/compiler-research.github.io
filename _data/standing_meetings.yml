@@ -3,6 +3,10 @@
   time_cest: "17:00"
   connect: "[Link to zoom](https://princeton.zoom.us/j/97915651167?pwd=MXJ1T2lhc3Z5QWlYbUFnMTZYQlNRdz09)"
   agenda:
+    - title: "Some Ideas for Faster Hessians in RooFit"
+      date: 2026-12-02 17:00:00 +0100
+      speaker: "Pavel Lipskiy"
+      link: "[Slides](/assets/presentations/Pavel_Lipskiy_Faster_Hessians_in_RooFit.pdf)"
     - title: "CRCon 2026 talk: One Copy Is Enough. Deduplicating Source Locations in Clang Modules"
       date: 2026-11-06 17:00:00 +0100
       speaker: "Ayokunle Amodu"
