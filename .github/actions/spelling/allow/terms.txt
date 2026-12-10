@@ -310,3 +310,15 @@ Werror
 Wimplicit
 Wpointer
 Wtautological
+alloc
+Dealloc
+deallocation
+deallocator
+fmodules
+gbl
+Klass
+memoization
+modulemaps
+pytest
+callgrind
+cppinterop
