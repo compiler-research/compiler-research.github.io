@@ -280,7 +280,7 @@ Three open PRs carry the work past the fellowship:
 - [Project proposal](/assets/docs/Enhance_Clang_Diagnostics_Proposal_Aditya_2026.pdf)
 - [Fellowship initial presentation](/assets/presentations/Aditya_Medhane_Enhance_Clang_Diagnostics_Intro.pdf)
 - [Fellowship midterm presentation](/assets/presentations/Aditya_Medhane_Enhance_Clang_Diagnostics_Midterm.pdf)
-- Fellowship end-term presentation (to be updated)
+- [Fellowship end-term presentation](/assets/presentations/Aditya_Medhane_Enhance_Clang_Diagnostics_End_Term.pdf)
 - [CompilerResearchCon 2026](/crcon2026/) ([slides](/assets/presentations/Aditya_Medhane-CRCon26_Enhancing_Clang_Diagnostics.pdf))
 - [My GitHub profile](https://github.com/flash1729)
 
